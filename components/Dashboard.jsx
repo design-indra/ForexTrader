@@ -583,13 +583,14 @@ export default function Dashboard({ userEmail = '', onLogout }) {
               <h3 className="text-sm font-bold text-slate-100 mb-4">Risk Settings</h3>
               <div className="space-y-4">
                 {[
-                  { key:'maxRiskPercent', label:'Max Risk %/Trade', min:0.5, max:5, step:0.5, suffix:'%' },
-                  { key:'stopLossPips',   label:'Stop Loss',        min:10,  max:100,step:5,  suffix:' pips' },
-                  { key:'takeProfitPips', label:'Take Profit',      min:20,  max:200,step:10, suffix:' pips' },
-                  { key:'trailingStopPips',label:'Trailing Stop',   min:5,   max:50, step:5,  suffix:' pips' },
-                  { key:'maxConsecutiveLosses',label:'Max Consec. Losses',min:1,max:10,step:1,suffix:'x' },
-                  { key:'targetProfitUSD',label:'Target Profit',   min:50,  max:5000,step:50,suffix:' USD' },
-                  { key:'cooldownSeconds', label:'Cooldown',        min:10,  max:300, step:10, suffix:' sec' },
+                  { key:'maxRiskPercent', label:'Max Risk %/Trade', min:0.5, max:5,    step:0.5,  suffix:'%' },
+                  { key:'maxLotSize',     label:'Max Lot Size',     min:0.01,max:1.0,  step:0.01, suffix:' lot' },
+                  { key:'stopLossPips',   label:'Stop Loss',        min:10,  max:100,  step:5,    suffix:' pips' },
+                  { key:'takeProfitPips', label:'Take Profit',      min:20,  max:200,  step:10,   suffix:' pips' },
+                  { key:'trailingStopPips',label:'Trailing Stop',   min:5,   max:50,   step:5,    suffix:' pips' },
+                  { key:'maxConsecutiveLosses',label:'Max Consec. Losses',min:1,max:10,step:1,    suffix:'x' },
+                  { key:'targetProfitUSD',label:'Target Profit',    min:50,  max:5000, step:50,   suffix:' USD' },
+                  { key:'cooldownSeconds', label:'Cooldown',        min:10,  max:300,  step:10,   suffix:' sec' },
                 ].map(({ key, label, min, max, step, suffix }) => (
                   <div key={key}>
                     <div className="flex justify-between text-xs mb-1.5">
